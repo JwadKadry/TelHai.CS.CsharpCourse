@@ -1,0 +1,9 @@
+﻿<Application x:Class="Telahai.CSharpCourse._05_Wpflinq.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Telahai.CSharpCourse._05_Wpflinq"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

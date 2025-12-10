@@ -1,0 +1,13 @@
+﻿<Window x:Class="TelHai.CS.CsharpCourse._04_WPF_App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TelHai.CS.CsharpCourse._04_WPF_App"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Canvas Background="#FFB2DAFD">
+        <Button Content="Click Me" Canvas.Left="366" Canvas.Top="85" Height="26" Width="68" Background="#FFE34C4C" Click="Button_Click"/>
+    </Canvas>
+
+</Window>

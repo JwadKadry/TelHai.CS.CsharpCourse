@@ -1,0 +1,84 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11222.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse", "TelHai.CS.CsharpCourse\TelHai.CS.CsharpCourse.csproj", "{4DD8D36D-A6B8-4775-AAA8-5A58CCBB6F9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.01_Practice", "TelHai.CS.CsharpCourse.01_Practice\TelHai.CS.CsharpCourse.01_Practice.csproj", "{DB0088AF-BADA-4A73-A0F7-4BC5B70DE722}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02_Practice", "02_Practice\02_Practice.csproj", "{CBA8284C-3519-4DD9-9AAA-4E9144A81E1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.02_DataTypes", "TelHai.CS.CsharpCourse.02_DataTypes\TelHai.CS.CsharpCourse.02_DataTypes.csproj", "{9C438715-C2EF-4F18-AC66-6FF2AE31C6C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.03_OOP", "TelHai.CS.CsharpCourse.03_OOP\TelHai.CS.CsharpCourse.03_OOP.csproj", "{A7E1FC32-B4B9-4A9D-B2FF-FC053569F842}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.Services", "TelHai.CS.CsharpCourse.Services\TelHai.CS.CsharpCourse.Services.csproj", "{35C22503-35D1-4D22-A724-D35691038770}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.04_WPF_App", "TelHai.CS.CsharpCourse.04_WPF_App\TelHai.CS.CsharpCourse.04_WPF_App.csproj", "{9B5C6C8C-5FF6-402A-9AEF-4665FED933F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.HW1.OleksiiFetsenets", "TelHai.CS.CsharpCourse.HW1.OleksiiFetsenets\TelHai.CS.CsharpCourse.HW1.OleksiiFetsenets.csproj", "{77F4A837-E208-4F61-B13A-04FF012AE4E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telahai.CSharpCourse.05_Wpflinq", "Telahai.CSharpCourse.05_Wpflinq\Telahai.CSharpCourse.05_Wpflinq.csproj", "{3EB3533A-49C1-4D66-9383-F3CA1719C130}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.DotNet.PlayerProject", "Telhai.DotNet.PlayerProject\Telhai.DotNet.PlayerProject.csproj", "{C2719E19-1AC5-46E3-AC93-6B3DC7E80899}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DD8D36D-A6B8-4775-AAA8-5A58CCBB6F9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DD8D36D-A6B8-4775-AAA8-5A58CCBB6F9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DD8D36D-A6B8-4775-AAA8-5A58CCBB6F9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DD8D36D-A6B8-4775-AAA8-5A58CCBB6F9A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB0088AF-BADA-4A73-A0F7-4BC5B70DE722}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB0088AF-BADA-4A73-A0F7-4BC5B70DE722}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB0088AF-BADA-4A73-A0F7-4BC5B70DE722}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB0088AF-BADA-4A73-A0F7-4BC5B70DE722}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBA8284C-3519-4DD9-9AAA-4E9144A81E1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBA8284C-3519-4DD9-9AAA-4E9144A81E1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBA8284C-3519-4DD9-9AAA-4E9144A81E1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBA8284C-3519-4DD9-9AAA-4E9144A81E1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C438715-C2EF-4F18-AC66-6FF2AE31C6C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C438715-C2EF-4F18-AC66-6FF2AE31C6C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C438715-C2EF-4F18-AC66-6FF2AE31C6C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C438715-C2EF-4F18-AC66-6FF2AE31C6C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7E1FC32-B4B9-4A9D-B2FF-FC053569F842}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7E1FC32-B4B9-4A9D-B2FF-FC053569F842}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7E1FC32-B4B9-4A9D-B2FF-FC053569F842}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7E1FC32-B4B9-4A9D-B2FF-FC053569F842}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35C22503-35D1-4D22-A724-D35691038770}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35C22503-35D1-4D22-A724-D35691038770}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35C22503-35D1-4D22-A724-D35691038770}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35C22503-35D1-4D22-A724-D35691038770}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B5C6C8C-5FF6-402A-9AEF-4665FED933F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B5C6C8C-5FF6-402A-9AEF-4665FED933F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B5C6C8C-5FF6-402A-9AEF-4665FED933F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B5C6C8C-5FF6-402A-9AEF-4665FED933F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77F4A837-E208-4F61-B13A-04FF012AE4E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77F4A837-E208-4F61-B13A-04FF012AE4E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77F4A837-E208-4F61-B13A-04FF012AE4E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77F4A837-E208-4F61-B13A-04FF012AE4E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EB3533A-49C1-4D66-9383-F3CA1719C130}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EB3533A-49C1-4D66-9383-F3CA1719C130}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EB3533A-49C1-4D66-9383-F3CA1719C130}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EB3533A-49C1-4D66-9383-F3CA1719C130}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2719E19-1AC5-46E3-AC93-6B3DC7E80899}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2719E19-1AC5-46E3-AC93-6B3DC7E80899}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2719E19-1AC5-46E3-AC93-6B3DC7E80899}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2719E19-1AC5-46E3-AC93-6B3DC7E80899}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6366461D-CB9B-4A1A-A81B-9F3A5217AF69}
+	EndGlobalSection
+EndGlobal
